@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="760" height="280" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <text x="380" y="28" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1E293B">Current Friction vs. Happy Path Default</text>
+  <rect x="210" y="48" width="340" height="44" rx="7" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+    <text x="380" y="62.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1C323B">Student must remember each test and manually</text>
+  <text x="380" y="78.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1C323B">trigger an accommodation booking</text>
+  <line x1="300" y1="92" x2="180" y2="130" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="460" y1="92" x2="580" y2="130" stroke="#334155" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="44" y="132" width="272" height="46" rx="7" fill="#F8FAFB" stroke="#64748B" stroke-width="1.4"/>
+    <text x="180" y="147.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Missed notice or executive-function</text>
+  <text x="180" y="163.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">overload blocks booking</text>
+  <rect x="444" y="132" width="272" height="46" rx="7" fill="#F8FAFB" stroke="#64748B" stroke-width="1.4"/>
+    <text x="580" y="147.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Professor updates test date without</text>
+  <text x="580" y="163.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">syncing Test Centre seats</text>
+  <line x1="180" y1="178" x2="310" y2="212" stroke="#9B6B3B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="580" y1="178" x2="450" y2="212" stroke="#9B6B3B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="140" y="214" width="480" height="46" rx="7" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="380" y="229.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Result: Eligible students under-use the Test Centre.</text>
+  <text x="380" y="245.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Happy Path flips the default: non-action confirms; opt-out is optional.</text>
+</svg>

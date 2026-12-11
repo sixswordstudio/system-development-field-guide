@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 360" width="780" height="360" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="780" height="360" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <text x="390" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1E293B">State Machine Diagram · TestBooking Lifetime</text>
+  <circle cx="42" cy="130" r="9.5" fill="#1E293B"/>
+  <line x1="52" y1="130" x2="90" y2="130" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="92" y="106" width="134" height="48" rx="12" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.8"/>
+    <text x="159" y="130.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">Auto-Scheduled</text>
+
+  <line x1="226" y1="130" x2="328" y2="130" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="278" y="106" text-anchor="middle" font-size="10" fill="#52606D">autoConfirm() /</text>
+  <text x="278" y="119" text-anchor="middle" font-size="10" fill="#52606D">bulkAccept()</text>
+  <text x="278" y="146" text-anchor="middle" font-size="10" fill="#52606D">[deadline passed]</text>
+
+  <rect x="330" y="106" width="132" height="48" rx="12" fill="#EDF5F0" stroke="#3F6F52" stroke-width="1.8"/>
+    <text x="396" y="130.0" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">Confirmed</text>
+
+  <!-- Self loop on Confirmed -->
+  <path d="M 374 106 C 374 68, 418 68, 418 104" fill="none" stroke="#3F6F52" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="396" y="60" text-anchor="middle" font-size="10.5" fill="#264733">reschedule() [roomFree]</text>
+
+  <!-- Confirmed -> Completed -> FinalState -->
+  <line x1="462" y1="130" x2="546" y2="130" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="504" y="118" text-anchor="middle" font-size="10.5" fill="#52606D">checkIn()</text>
+  <rect x="548" y="106" width="122" height="48" rx="12" fill="#EDF5F0" stroke="#3F6F52" stroke-width="1.8"/>
+    <text x="609" y="130.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">Completed</text>
+  <line x1="670" y1="130" x2="710" y2="130" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <circle cx="724" cy="130" r="10.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="724" cy="130" r="6" fill="#1E293B"/>
+
+  <!-- Auto-Scheduled -> Needs Review -->
+  <path d="M 218 154 L 218 206 L 328 242" fill="none" stroke="#9B6B3B" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="262" y="218" text-anchor="middle" font-size="10" fill="#634222">reschedule() [noRoom]</text>
+
+  <!-- Confirmed <-> Needs Review -->
+  <line x1="364" y1="154" x2="364" y2="232" stroke="#9B6B3B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="282" y="198" text-anchor="middle" font-size="10.5" fill="#634222">reschedule() [noRoom]</text>
+  <rect x="330" y="234" width="144" height="48" rx="12" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.8"/>
+    <text x="402" y="258.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Needs Review</text>
+  <line x1="432" y1="234" x2="432" y2="156" stroke="#3F6F52" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="514" y="198" text-anchor="middle" font-size="10.5" fill="#264733">assignSeat() [altFound]</text>
+
+  <!-- Cancel -> Cancelled -> FinalState -->
+  <line x1="159" y1="154" x2="159" y2="232" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="330" y1="258" x2="226" y2="258" stroke="#64748B" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="278" y="248" text-anchor="middle" font-size="10.5" fill="#52606D">cancel()</text>
+  <text x="122" y="198" text-anchor="middle" font-size="10.5" fill="#52606D">cancel()</text>
+  <rect x="94" y="234" width="130" height="48" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="1.6"/>
+    <text x="159" y="258.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Cancelled</text>
+  <line x1="94" y1="258" x2="56" y2="258" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <circle cx="42" cy="258" r="10.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="42" cy="258" r="6" fill="#1E293B"/>
+
+  <text x="390" y="330" text-anchor="middle" font-size="11" fill="#52606D">Models the TestBooking lifetime from creation (Auto-Scheduled) to completion or opt-out cancellation.</text>
+</svg>
