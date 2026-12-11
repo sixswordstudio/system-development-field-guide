@@ -1,0 +1,293 @@
+@page {
+  size: letter portrait;
+  margin: 0.62in 0.6in 0.65in 0.6in;
+  @top-left {
+    content: "PROJECT FIELD GUIDE · SYSTEMS ANALYSIS & DESIGN";
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 7.5pt;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #475569;
+    border-bottom: 0.75pt solid #CBD5E1;
+    padding-bottom: 4pt;
+    margin-bottom: 8pt;
+  }
+  @top-right {
+    content: "BK-2026-0418 REFERENCE EDITION";
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 7.5pt;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #64748B;
+    border-bottom: 0.75pt solid #CBD5E1;
+    padding-bottom: 4pt;
+    margin-bottom: 8pt;
+  }
+  @bottom-left {
+    content: "Logical Systems Analysis · Behavioural Modelling · Interaction Design";
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 7.5pt;
+    color: #64748B;
+  }
+  @bottom-right {
+    content: "Page " counter(page) " of " counter(pages);
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    font-weight: 600;
+    color: #334155;
+  }
+}
+
+@page :first {
+  margin: 0.25in;
+  @top-left { content: none; }
+  @top-right { content: none; }
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+:root {
+  --ink: #0F172A;
+  --muted: #475569;
+  --border: #CBD5E1;
+  --panel: #F8FAFC;
+  --stage-color: #1E5B70;
+  --stage-bg: #E6F1F5;
+  --stage-dark: #0F3847;
+}
+
+.stage-1 { --stage-color: #1E5B70; --stage-bg: #E6F1F5; --stage-dark: #0F3847; }
+.stage-2 { --stage-color: #0F766E; --stage-bg: #E6F4F1; --stage-dark: #094843; }
+.stage-3 { --stage-color: #B45309; --stage-bg: #FEF3C7; --stage-dark: #78350F; }
+.stage-4 { --stage-color: #4338CA; --stage-bg: #EEF2FF; --stage-dark: #2E248C; }
+.stage-5 { --stage-color: #15803D; --stage-bg: #DCFCE7; --stage-dark: #0F5328; }
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  font-size: 9.5pt;
+  line-height: 1.46;
+  color: var(--ink);
+  margin: 0;
+  padding: 0;
+}
+
+.cover-page {
+  page-break-after: always;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+
+.cover-page svg {
+  width: 100%;
+  height: auto;
+  max-height: 10.35in;
+}
+
+.stage-section {
+  page-break-before: always;
+}
+
+h1 {
+  display: none;
+}
+
+h2 {
+  font-size: 16pt;
+  font-weight: 800;
+  color: var(--stage-dark);
+  border-bottom: 2pt solid var(--stage-color);
+  padding-bottom: 4pt;
+  margin: 0 0 10pt 0;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 12.5pt;
+  font-weight: 700;
+  color: var(--stage-dark);
+  background: var(--stage-bg);
+  border-left: 4pt solid var(--stage-color);
+  padding: 5pt 9pt;
+  border-radius: 0 4pt 4pt 0;
+  margin: 14pt 0 8pt 0;
+  break-after: avoid;
+}
+
+h4 {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--stage-color);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 10pt 0 5pt 0;
+  break-after: avoid;
+}
+
+p {
+  margin: 0 0 7pt 0;
+}
+
+a {
+  color: var(--stage-color);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 8.5pt;
+  background: #F1F5F9;
+  border: 0.5pt solid #E2E8F0;
+  padding: 0.5pt 3pt;
+  border-radius: 3pt;
+  color: #0F172A;
+}
+
+pre {
+  background: #F8FAFC;
+  border: 0.75pt solid #CBD5E1;
+  border-left: 3pt solid var(--stage-color);
+  border-radius: 4pt;
+  padding: 8pt 10pt;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 8pt;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+  break-inside: avoid;
+  margin: 6pt 0 10pt 0;
+}
+
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 8pt;
+}
+
+blockquote.cockpit {
+  margin: 6pt 0 10pt 0;
+  padding: 8pt 11pt;
+  background: #F8FAFC;
+  border: 0.75pt solid #CBD5E1;
+  border-left: 3.5pt solid var(--stage-color);
+  border-radius: 4pt;
+  font-size: 8.8pt;
+  break-inside: avoid;
+}
+
+blockquote.cockpit p {
+  margin: 0 0 4pt 0;
+}
+
+blockquote.cockpit ul {
+  margin: 4pt 0 0 0;
+  padding-left: 4pt;
+  list-style: none;
+}
+
+blockquote.cockpit li {
+  margin: 2pt 0;
+}
+
+.chk {
+  display: inline-block;
+  width: 9pt;
+  height: 9pt;
+  border: 1pt solid var(--stage-color);
+  border-radius: 2pt;
+  margin-right: 5pt;
+  vertical-align: -1pt;
+  background: #FFFFFF;
+}
+
+ol, ul {
+  margin: 0 0 8pt 0;
+  padding-left: 18pt;
+}
+
+li {
+  margin: 0 0 4pt 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6pt 0 10pt 0;
+  font-size: 8.5pt;
+  break-inside: avoid;
+}
+
+th {
+  background: var(--stage-bg);
+  color: var(--stage-dark);
+  font-weight: 700;
+  text-align: left;
+  padding: 5pt 7pt;
+  border: 0.75pt solid #CBD5E1;
+}
+
+td {
+  padding: 5pt 7pt;
+  border: 0.75pt solid #CBD5E1;
+  vertical-align: top;
+}
+
+td:first-child code {
+  white-space: nowrap;
+}
+
+tr {
+  break-inside: avoid;
+}
+
+figure.svg-fig {
+  margin: 8pt 0 10pt 0;
+  text-align: center;
+  break-inside: avoid;
+}
+
+figure.svg-fig svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border: 0.6pt solid #E2E8F0;
+  border-radius: 5pt;
+}
+
+figure.svg-strip {
+  margin: 0 0 8pt 0;
+  break-inside: avoid;
+}
+
+figure.svg-strip svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+figcaption {
+  font-size: 8pt;
+  color: var(--muted);
+  margin-top: 3pt;
+  font-style: italic;
+}
+
+hr {
+  border: none;
+  border-top: 1pt solid #E2E8F0;
+  margin: 10pt 0;
+}
+
+.ref-list li {
+  font-size: 8.5pt;
+  margin-bottom: 5pt;
+  word-break: break-word;
+}
