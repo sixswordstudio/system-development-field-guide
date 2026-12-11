@@ -4,10 +4,8 @@
 from __future__ import annotations
 
 import html
-import os
 import re
 import subprocess
-import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -34,6 +32,25 @@ FORBIDDEN_STRINGS = [
     "instead of inventing",
     "do not invent",
     "merely",
+    "BCE",
+    "GRASP",
+    "Mechanical Invariant",
+    "Rolling-Wave",
+    "Cockpit",
+    "TCO",
+    "p95",
+    "idempotency",
+    "choreography",
+    "atomic",
+    "REFERENCE EDITION",
+    "$10,800",
+    "$6,750",
+]
+
+DELIVERABLE_CODES = [
+    "1.1", "1.2", "1.3", "2.1", "2.2",
+    "3.1", "3.2", "3.3", "4.1", "4.2", "4.3",
+    "5.1", "5.2", "5.3",
 ]
 
 CHROME_PATHS = [
@@ -71,18 +88,12 @@ def preflight_check(md_text: str) -> None:
         if target not in anchors:
             errors.append(f"Broken internal anchor link: #{target}")
 
-    # 4. Required maps (1.1..5.3) & strips (stage-1..stage-5)
-    expected_maps = [
-        "1.1", "1.2", "1.3", "2.1", "2.2",
-        "3.1", "3.2", "3.3", "4.1", "4.2", "4.3",
-        "5.1", "5.2", "5.3",
-    ]
-    for code in expected_maps:
+    # 4. Required composition maps (1.1..5.3) & spatial locator strips (1.1..5.3)
+    for code in DELIVERABLE_CODES:
         if f"assets/maps/{code}.svg" not in img_refs:
             errors.append(f"Deliverable {code} missing composition map reference")
-    for st in range(1, 6):
-        if f"assets/strips/stage-{st}.svg" not in img_refs:
-            errors.append(f"Stage {st} missing progress strip reference")
+        if f"assets/strips/{code}.svg" not in img_refs:
+            errors.append(f"Deliverable {code} missing spatial locator strip reference")
 
     if errors:
         raise RuntimeError("Pre-flight checks failed:\n  - " + "\n  - ".join(errors))
@@ -93,29 +104,32 @@ def preflight_check(md_text: str) -> None:
 
 
 def inline_format(text: str) -> str:
-    # Preserve <br> tags inside table cells
     text = text.replace("<br>", "\x00BR\x00")
-    # Escape HTML first
     text = html.escape(text, quote=False)
     text = text.replace("\x00BR\x00", "<br>")
 
-    # Inline code
-    text = re.sub(r"`([^`]+)`", lambda m: f"<code>{m.group(1)}</code>", text)
-    # Links [label](href)
+    code_spans: list[str] = []
+
+    def stash_code(m: re.Match[str]) -> str:
+        idx = len(code_spans)
+        code_spans.append(f"<code>{m.group(1)}</code>")
+        return f"\x00CODE{idx}\x00"
+
+    text = re.sub(r"`([^`]+)`", stash_code, text)
     text = re.sub(
         r"\[([^\]]+)\]\(([^)]+)\)",
         lambda m: f'<a href="{html.escape(m.group(2), quote=True)}">{m.group(1)}</a>',
         text,
     )
-    # Bare URLs
     text = re.sub(
         r'(?<![">])(https?://[^\s<]+)',
         lambda m: f'<a href="{html.escape(m.group(1), quote=True)}">{m.group(1)}</a>',
         text,
     )
-    # Bold & Italic
     text = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", text)
     text = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", text)
+    for idx, span in enumerate(code_spans):
+        text = text.replace(f"\x00CODE{idx}\x00", span)
     return text
 
 
@@ -134,11 +148,20 @@ def md_to_html(md_text: str) -> str:
     out: list[str] = []
     i = 0
     in_stage = False
+    in_deliverable = False
+    deliv_count_in_stage = 0
     current_stage = 0
     in_ref = False
 
+    def close_deliverable() -> None:
+        nonlocal in_deliverable
+        if in_deliverable:
+            out.append("</article>")
+            in_deliverable = False
+
     def close_stage() -> None:
         nonlocal in_stage
+        close_deliverable()
         if in_stage:
             out.append("</section>")
             in_stage = False
@@ -151,15 +174,21 @@ def md_to_html(md_text: str) -> str:
             i += 1
             continue
 
-        # Anchor tag
         m_anchor = re.match(r'^<a id="([^"]+)"></a>$', stripped)
         if m_anchor:
             aid = m_anchor.group(1)
             if aid.startswith("stage-"):
                 close_stage()
                 current_stage = int(aid.split("-")[1])
+                deliv_count_in_stage = 0
                 out.append(f'<section class="stage-section stage-{current_stage}" id="{aid}">')
                 in_stage = True
+            elif aid.startswith("d-"):
+                close_deliverable()
+                deliv_count_in_stage += 1
+                cls = "deliverable-block first-in-stage" if deliv_count_in_stage == 1 else "deliverable-block"
+                out.append(f'<article class="{cls}" id="{aid}">')
+                in_deliverable = True
             elif aid == "reference-standards":
                 close_stage()
                 in_ref = True
@@ -169,20 +198,17 @@ def md_to_html(md_text: str) -> str:
             i += 1
             continue
 
-        # Horizontal rule
         if stripped == "---":
             out.append("<hr/>")
             i += 1
             continue
 
-        # Image line
         m_img = re.match(r"^!\[([^\]]*)\]\(([^)]+)\)$", stripped)
         if m_img:
             out.append(render_svg_figure(m_img.group(1), m_img.group(2)))
             i += 1
             continue
 
-        # Fenced code block
         if stripped.startswith("```"):
             code_lines: list[str] = []
             i += 1
@@ -193,7 +219,6 @@ def md_to_html(md_text: str) -> str:
             out.append("<pre><code>" + "\n".join(code_lines) + "</code></pre>")
             continue
 
-        # Headings
         m_h = re.match(r"^(#{1,4})\s+(.*)$", stripped)
         if m_h:
             lvl = len(m_h.group(1))
@@ -201,13 +226,12 @@ def md_to_html(md_text: str) -> str:
             i += 1
             continue
 
-        # Blockquote (Cockpit card)
         if stripped.startswith(">"):
             bq_lines: list[str] = []
             while i < len(lines) and lines[i].strip().startswith(">"):
                 bq_lines.append(lines[i].strip()[1:].lstrip())
                 i += 1
-            out.append('<blockquote class="cockpit">')
+            out.append('<blockquote class="summary-card">')
             ul_open = False
             for bl in bq_lines:
                 if bl.startswith("- [ ] "):
@@ -226,7 +250,6 @@ def md_to_html(md_text: str) -> str:
             out.append("</blockquote>")
             continue
 
-        # Table
         if stripped.startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|$", lines[i + 1].strip()):
             headers = [c.strip() for c in stripped.strip("|").split("|")]
             i += 2
@@ -240,7 +263,6 @@ def md_to_html(md_text: str) -> str:
             out.append("</tbody></table>")
             continue
 
-        # Ordered list
         if re.match(r"^\d+\.\s+", stripped):
             out.append("<ol>")
             while i < len(lines):
@@ -249,7 +271,6 @@ def md_to_html(md_text: str) -> str:
                 if m_ol:
                     item_parts = [inline_format(m_ol.group(1))]
                     i += 1
-                    # Collect nested bullets inside ordered item
                     sub_bullets: list[str] = []
                     while i < len(lines) and re.match(r"^\s{2,}-\s+", lines[i]):
                         sub_bullets.append(re.sub(r"^\s+-\s+", "", lines[i]).strip())
@@ -262,7 +283,6 @@ def md_to_html(md_text: str) -> str:
             out.append("</ol>")
             continue
 
-        # Unordered list
         if stripped.startswith("- "):
             cls = ' class="ref-list"' if in_ref else ""
             out.append(f"<ul{cls}>")
@@ -272,7 +292,6 @@ def md_to_html(md_text: str) -> str:
             out.append("</ul>")
             continue
 
-        # Paragraph
         para_lines = [stripped]
         i += 1
         while i < len(lines):
@@ -337,7 +356,7 @@ def main() -> None:
 <html lang="en">
 <head>
   <meta charset="utf-8"/>
-  <title>Project Field Guide — Systems Analysis &amp; Object-Oriented Design</title>
+  <title>Project Field Guide — Systems Analysis &amp; Design</title>
   <style>
 {css_text}
   </style>

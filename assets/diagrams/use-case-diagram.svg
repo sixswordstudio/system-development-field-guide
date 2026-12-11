@@ -1,86 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 410" width="780" height="410" font-family="Segoe UI, Arial, Helvetica, sans-serif">
-  <rect width="780" height="410" fill="#FFFFFF" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="800" height="480" fill="#FFFFFF" rx="8"/>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
-    </marker>
-    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
     </marker>
     <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
     </marker>
     <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
-      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
     </marker>
     <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
-      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
     </marker>
   </defs>
-  <text x="390" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Use Case Diagram · Accommodated Exam Booking System</text>
-  <rect x="194" y="48" width="392" height="326" rx="10" fill="#FFFBEB" stroke="#B45309" stroke-width="2.2"/>
-  <text x="390" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#78350F">Accommodated Exam Booking System</text>
+  <text x="400" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1E293B">Use Case Diagram · Happy Path Test Centre Automator (5 Use Cases)</text>
+  <rect x="192" y="44" width="416" height="402" rx="10" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="2"/>
+  <text x="400" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#634222">Happy Path Test Centre Automator</text>
 
-  <ellipse cx="316" cy="116" rx="94" ry="27" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
-    <text x="316" y="108.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">UC-01: Submit a</text>
-  <text x="316" y="124.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">booking request</text>
+  <ellipse cx="304" cy="110" rx="94" ry="23" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="304" y="102.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">UC-01: Auto-Schedule</text>
+  <text x="304" y="118.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Accommodated Tests</text>
 
-  <ellipse cx="316" cy="204" rx="98" ry="34" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
-    <text x="316" y="190.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">UC-02: Revise a booking</text>
-  <text x="316" y="206.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">on date change</text>
-  <text x="316" y="226" text-anchor="middle" font-size="9.5" fill="#78350F">ext. pt: capacity conflict</text>
+  <ellipse cx="512" cy="138" rx="78" ry="22" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.4"/>
+    <text x="512" y="130.0" text-anchor="middle" font-size="10.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Verify Accommodation</text>
+  <text x="512" y="146.0" text-anchor="middle" font-size="10.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Profile</text>
 
-  <ellipse cx="486" cy="160" rx="80" ry="25" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
-    <text x="486" y="152.0" text-anchor="middle" font-size="11" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Verify accommodation</text>
-  <text x="486" y="168.0" text-anchor="middle" font-size="11" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">profile</text>
+  <ellipse cx="304" cy="180" rx="94" ry="23" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="304" y="172.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">UC-02: Confirm or Opt</text>
+  <text x="304" y="188.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Out of Test Booking</text>
 
-  <ellipse cx="482" cy="318" rx="84" ry="25" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
-    <text x="482" y="310.0" text-anchor="middle" font-size="11" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Escalate capacity</text>
-  <text x="482" y="326.0" text-anchor="middle" font-size="11" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">conflict</text>
+  <ellipse cx="304" cy="256" rx="94" ry="28" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="304" y="242.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">UC-03: Update or Bulk-</text>
+  <text x="304" y="258.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Accept Test Details</text>
+  <text x="304" y="274" text-anchor="middle" font-size="9.5" fill="#634222">ext. pt: room conflict</text>
+
+  <ellipse cx="512" cy="296" rx="76" ry="22" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.4"/>
+    <text x="512" y="288.0" text-anchor="middle" font-size="10.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Resolve Room</text>
+  <text x="512" y="304.0" text-anchor="middle" font-size="10.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Conflict</text>
+
+  <ellipse cx="304" cy="336" rx="94" ry="23" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="304" y="328.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">UC-04: Manage Test</text>
+  <text x="304" y="344.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Check-In &amp; Seating</text>
+
+  <ellipse cx="304" cy="406" rx="94" ry="23" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="304" y="398.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">UC-05: View Status &amp;</text>
+  <text x="304" y="414.0" text-anchor="middle" font-size="11" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Accommodations</text>
 
   <!-- Include & Extend -->
-  <line x1="402" y1="128" x2="432" y2="140" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/>
-  <text x="434" y="124" font-size="10.5" font-weight="600" fill="#78350F">«include»</text>
-  <line x1="404" y1="190" x2="434" y2="178" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/>
-  <text x="436" y="198" font-size="10.5" font-weight="600" fill="#78350F">«include»</text>
-  <line x1="436" y1="296" x2="366" y2="236" stroke="#1E293B" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/>
-  <text x="416" y="266" font-size="10.5" font-weight="600" fill="#78350F">«extend»</text>
+  <line x1="392" y1="118" x2="438" y2="128" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/>
+  <text x="410" y="140" font-size="10" font-weight="600" fill="#634222">«include»</text>
+  <line x1="444" y1="284" x2="392" y2="268" stroke="#334155" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#open-arrow)"/>
+  <text x="414" y="294" font-size="10" font-weight="600" fill="#634222">«extend»</text>
 
-  <!-- Primary Actors (Left) -->
-    <circle cx="84" cy="80" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="91" x2="84" y2="118" stroke="#0F172A" stroke-width="2"/>
-  <line x1="68" y1="101" x2="100" y2="101" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="118" x2="71" y2="136" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="118" x2="97" y2="136" stroke="#0F172A" stroke-width="2"/>
-  <text x="84" y="154" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Student</text>
-  <text x="84" y="170" text-anchor="middle" font-size="11" fill="#475569">(Primary: UC-01)</text>
-    <circle cx="84" cy="196" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="207" x2="84" y2="234" stroke="#0F172A" stroke-width="2"/>
-  <line x1="68" y1="217" x2="100" y2="217" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="234" x2="71" y2="252" stroke="#0F172A" stroke-width="2"/>
-  <line x1="84" y1="234" x2="97" y2="252" stroke="#0F172A" stroke-width="2"/>
-  <text x="84" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Instructor</text>
-  <text x="84" y="286" text-anchor="middle" font-size="11" fill="#475569">(Primary: UC-02)</text>
+  <!-- Left Actors -->
+    <circle cx="84" cy="157" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="167" x2="84" y2="192" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="70" y1="177" x2="98" y2="177" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="192" x2="72" y2="209" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="192" x2="96" y2="209" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="84" y="226" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Student</text>
+  <text x="84" y="241" text-anchor="middle" font-size="10.5" fill="#52606D">(UC-02, UC-05)</text>
+    <circle cx="84" cy="291" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="301" x2="84" y2="326" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="70" y1="311" x2="98" y2="311" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="326" x2="72" y2="343" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="84" y1="326" x2="96" y2="343" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="84" y="360" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Professor</text>
+  <text x="84" y="375" text-anchor="middle" font-size="10.5" fill="#52606D">(UC-03, UC-05)</text>
 
-  <!-- Supporting Actors (Right) -->
-    <circle cx="690" cy="96" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
-  <line x1="690" y1="107" x2="690" y2="134" stroke="#0F172A" stroke-width="2"/>
-  <line x1="674" y1="117" x2="706" y2="117" stroke="#0F172A" stroke-width="2"/>
-  <line x1="690" y1="134" x2="677" y2="152" stroke="#0F172A" stroke-width="2"/>
-  <line x1="690" y1="134" x2="703" y2="152" stroke="#0F172A" stroke-width="2"/>
-  <text x="690" y="170" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Coordinator</text>
-  <text x="690" y="186" text-anchor="middle" font-size="11" fill="#475569">(Supporting)</text>
-  <rect x="614" y="242" width="146" height="58" rx="6" fill="#F8FAFC" stroke="#475569" stroke-width="1.8"/>
-    <text x="687" y="255.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">«system»</text>
-  <text x="687" y="271.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Academic Calendar</text>
-  <text x="687" y="287.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Service</text>
+  <!-- Right Actors & External Systems -->
+  <rect x="630" y="64" width="144" height="44" rx="6" fill="#F8FAFB" stroke="#475569" stroke-width="1.5"/>
+    <text x="702" y="78.0" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">«system» DC Connect</text>
+  <text x="702" y="94.0" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">(Tests &amp; Rosters)</text>
+  <rect x="630" y="124" width="144" height="44" rx="6" fill="#F8FAFB" stroke="#475569" stroke-width="1.5"/>
+    <text x="702" y="138.0" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">«system» ASC DB</text>
+  <text x="702" y="154.0" text-anchor="middle" font-size="10.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">(Accommodations)</text>
+    <circle cx="702" cy="271" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="702" y1="281" x2="702" y2="306" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="688" y1="291" x2="716" y2="291" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="702" y1="306" x2="690" y2="323" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="702" y1="306" x2="714" y2="323" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="702" y="340" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Test Centre Staff</text>
+  <text x="702" y="355" text-anchor="middle" font-size="10.5" fill="#52606D">(UC-04)</text>
 
-  <!-- Associations (routing cleanly around ellipses) -->
-  <line x1="112" y1="116" x2="222" y2="116" stroke="#1E293B" stroke-width="1.8"/>
-  <line x1="112" y1="204" x2="218" y2="204" stroke="#1E293B" stroke-width="1.8"/>
-  <line x1="664" y1="120" x2="410" y2="116" stroke="#1E293B" stroke-width="1.8"/>
-  <path d="M 664 138 Q 520 226 414 212" fill="none" stroke="#1E293B" stroke-width="1.8"/>
-  <line x1="664" y1="156" x2="556" y2="306" stroke="#1E293B" stroke-width="1.8"/>
-  <path d="M 614 268 Q 500 248 412 218" fill="none" stroke="#1E293B" stroke-width="1.8"/>
-  <text x="390" y="394" text-anchor="middle" font-size="11" fill="#475569">Trace: BK-2026-0418 · Dashed «include» points to reused goal; «extend» points to base use case.</text>
+  <!-- Clean Associations -->
+  <line x1="110" y1="184" x2="210" y2="180" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 110 202 Q 160 320 210 400" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 110 314 Q 155 270 210 256" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <path d="M 110 332 Q 160 385 210 412" fill="none" stroke="#334155" stroke-width="1.6"/>
+
+  <line x1="630" y1="86" x2="398" y2="106" stroke="#334155" stroke-width="1.6"/>
+  <line x1="630" y1="146" x2="590" y2="140" stroke="#334155" stroke-width="1.6"/>
+  <line x1="676" y1="300" x2="588" y2="296" stroke="#334155" stroke-width="1.6"/>
+  <line x1="676" y1="316" x2="398" y2="336" stroke="#334155" stroke-width="1.6"/>
+
+  <text x="400" y="466" text-anchor="middle" font-size="11" fill="#52606D">5 core use cases stay well within the ≤ 6 use case boundary; dashed arrows show «include» and «extend».</text>
 </svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="800" height="520" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <text x="400" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1E293B">Sequence Diagram · UC-03 Update or Bulk-Accept Test Details</text>
+
+    <circle cx="74" cy="53" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="74" y1="63" x2="74" y2="88" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="60" y1="73" x2="88" y2="73" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="74" y1="88" x2="62" y2="105" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="74" y1="88" x2="86" y2="105" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="74" y="122" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Professor</text>
+  <rect x="170" y="56" width="124" height="34" rx="5" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+    <text x="232" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">test:CourseTest</text>
+  <rect x="350" y="56" width="124" height="34" rx="5" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+    <text x="412" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">bk:TestBooking</text>
+  <rect x="518" y="56" width="140" height="34" rx="5" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+    <text x="588" y="73.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">room:TestCentreRoom</text>
+    <circle cx="728" cy="53" r="10" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="728" y1="63" x2="728" y2="88" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="714" y1="73" x2="742" y2="73" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="728" y1="88" x2="716" y2="105" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="728" y1="88" x2="740" y2="105" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="728" y="122" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1E293B">Test Centre Staff</text>
+
+  <line x1="74" y1="132" x2="74" y2="472" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="232" y1="90" x2="232" y2="472" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="412" y1="90" x2="412" y2="472" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="588" y1="90" x2="588" y2="472" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 4"/>
+  <line x1="728" y1="132" x2="728" y2="472" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="5 4"/>
+
+  <!-- Activation bars -->
+  <rect x="227" y="152" width="10" height="292" fill="#FFFFFF" stroke="#2B4C59" stroke-width="1.3"/>
+  <rect x="407" y="182" width="10" height="240" fill="#FFFFFF" stroke="#2B4C59" stroke-width="1.3"/>
+  <rect x="583" y="206" width="10" height="38" fill="#FFFFFF" stroke="#2B4C59" stroke-width="1.3"/>
+  <rect x="583" y="294" width="10" height="34" fill="#FFFFFF" stroke="#2B4C59" stroke-width="1.3"/>
+
+  <!-- Messages -->
+  <line x1="74" y1="154" x2="226" y2="154" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="152" y="147" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">updateTestDate(id, dt)</text>
+
+  <line x1="237" y1="184" x2="406" y2="184" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="322" y="177" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">reschedule(dt)</text>
+
+  <line x1="417" y1="208" x2="582" y2="208" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="500" y="201" text-anchor="middle" font-size="10.5" fill="#1E293B">checkAvailability(dt)</text>
+  <line x1="583" y1="240" x2="418" y2="240" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+  <text x="500" y="234" text-anchor="middle" font-size="10" fill="#52606D">roomFree : Boolean</text>
+
+  <!-- alt Combined Fragment -->
+  <rect x="330" y="262" width="446" height="142" fill="none" stroke="#4B587C" stroke-width="1.5"/>
+  <polygon points="330,262 374,262 374,276 366,284 330,284" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.5"/>
+  <text x="352" y="277" text-anchor="middle" font-size="11" font-weight="700" fill="#4B587C">alt</text>
+  <text x="426" y="278" font-size="11" font-weight="700" fill="#3F6F52">[roomFree]</text>
+
+  <line x1="417" y1="296" x2="582" y2="296" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="500" y="290" text-anchor="middle" font-size="10.5" fill="#1E293B">assignSeat(bookingId)</text>
+  <line x1="583" y1="324" x2="418" y2="324" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+  <text x="500" y="318" text-anchor="middle" font-size="10" fill="#264733">Confirmed</text>
+
+  <line x1="330" y1="340" x2="776" y2="340" stroke="#4B587C" stroke-width="1.1" stroke-dasharray="5 4"/>
+  <text x="426" y="356" font-size="11" font-weight="700" fill="#9B6B3B">[else]</text>
+
+  <line x1="417" y1="382" x2="726" y2="382" stroke="#9B6B3B" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <text x="568" y="376" text-anchor="middle" font-size="10.5" font-weight="600" fill="#634222">flagNeedsReview(bookingId)</text>
+
+  <!-- Replies back -->
+  <line x1="407" y1="420" x2="238" y2="420" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+  <text x="322" y="414" text-anchor="middle" font-size="10" fill="#52606D">status : BookingStatus</text>
+  <line x1="227" y1="442" x2="76" y2="442" stroke="#475569" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+  <text x="152" y="436" text-anchor="middle" font-size="10" fill="#52606D">updated : BookingStatus</text>
+
+  <text x="400" y="502" text-anchor="middle" font-size="11" fill="#52606D">Every message calls an operation defined on the 6 domain classes in 4.1; open arrow = async notice.</text>
+</svg>

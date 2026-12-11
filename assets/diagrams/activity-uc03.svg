@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" width="800" height="610" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="800" height="610" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <text x="400" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1E293B">Activity Diagram · UC-03 Update or Bulk-Accept Test Details</text>
+  <rect x="20" y="42" width="246" height="524" fill="#F9F3EC" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="266" y="42" width="268" height="524" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="534" y="42" width="246" height="524" fill="#F8FAFB" stroke="#CBD5E1" stroke-width="1.4"/>
+  <text x="143" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#634222">Professor &amp; Student</text>
+  <text x="400" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2B4C59">Happy Path System</text>
+  <text x="657" y="64" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4B587C">Test Centre Staff</text>
+  <line x1="20" y1="74" x2="780" y2="74" stroke="#CBD5E1" stroke-width="1.4"/>
+
+  <circle cx="143" cy="96" r="9.5" fill="#1E293B"/>
+  <line x1="143" y1="106" x2="143" y2="124" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="38" y="126" width="210" height="40" rx="12" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.6"/>
+    <text x="143" y="138.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Update test date or bulk-</text>
+  <text x="143" y="154.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">accept class (Professor)</text>
+  <line x1="248" y1="146" x2="294" y2="146" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- MergeNode before repeated seat check -->
+  <polygon points="310,132 324,146 310,160 296,146" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6"/>
+  <line x1="324" y1="146" x2="344" y2="146" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="346" y="124" width="168" height="44" rx="12" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+    <text x="430" y="138.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Check quiet-room</text>
+  <text x="430" y="154.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">capacity for new date</text>
+  <line x1="430" y1="168" x2="430" y2="192" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- DecisionNode [roomFree] -->
+  <polygon points="430,194 454,216 430,238 406,216" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.8"/>
+  <text x="358" y="210" font-size="11" font-weight="700" fill="#3F6F52">[roomFree]</text>
+  <text x="488" y="210" font-size="11" font-weight="700" fill="#9B6B3B">[else]</text>
+
+  <!-- Staff conflict branch -->
+  <line x1="454" y1="216" x2="556" y2="216" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="558" y="194" width="198" height="44" rx="12" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.6"/>
+    <text x="657" y="208.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Mark Needs Review &amp;</text>
+  <text x="657" y="224.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">assign alternate room</text>
+  <line x1="657" y1="238" x2="657" y2="262" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <polygon points="657,264 679,284 657,304 635,284" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.8"/>
+  <text x="702" y="274" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9B6B3B">[noRoom]</text>
+  <path d="M 657 304 L 657 328 L 310 328 L 310 162" fill="none" stroke="#4B587C" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+  <text x="580" y="344" font-size="10.5" font-weight="700" fill="#3F6F52">[altFound]</text>
+  <line x1="679" y1="284" x2="732" y2="284" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <circle cx="746" cy="284" r="10.5" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="740" y1="278" x2="752" y2="290" stroke="#1E293B" stroke-width="1.8"/>
+  <line x1="752" y1="278" x2="740" y2="290" stroke="#1E293B" stroke-width="1.8"/>
+  <text x="746" y="308" text-anchor="middle" font-size="10" fill="#52606D">Escalate</text>
+
+  <!-- Confirm branch -->
+  <line x1="430" y1="238" x2="430" y2="358" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="338" y="360" width="184" height="40" rx="12" fill="#EDF5F0" stroke="#3F6F52" stroke-width="1.6"/>
+    <text x="430" y="372.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">Update TestBooking</text>
+  <text x="430" y="388.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">status -&gt; Confirmed</text>
+
+  <!-- Object Flow -->
+  <rect x="558" y="360" width="166" height="40" rx="0" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    <text x="641" y="372.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">TestBooking [Confirmed]</text>
+  <text x="641" y="388.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">(Object Flow)</text>
+  <line x1="522" y1="380" x2="556" y2="380" stroke="#334155" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+
+  <!-- Fork / Join -->
+  <line x1="430" y1="400" x2="430" y2="418" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="310" y="420" width="240" height="5" rx="2" fill="#1E293B"/>
+  <line x1="340" y1="425" x2="143" y2="452" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="505" y1="425" x2="657" y2="452" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <rect x="38" y="454" width="210" height="36" rx="12" fill="#FFFFFF" stroke="#9B6B3B" stroke-width="1.5"/>
+    <text x="143" y="464.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Receive updated test notice</text>
+  <text x="143" y="480.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">(Student)</text>
+  <rect x="558" y="454" width="198" height="36" rx="12" fill="#FFFFFF" stroke="#4B587C" stroke-width="1.5"/>
+    <text x="657" y="464.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">Lock quiet-room seat</text>
+  <text x="657" y="480.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1E293B">(Test Centre Staff)</text>
+
+  <line x1="143" y1="490" x2="340" y2="514" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <line x1="657" y1="490" x2="505" y2="514" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="310" y="516" width="240" height="5" rx="2" fill="#1E293B"/>
+  <line x1="430" y1="521" x2="430" y2="538" stroke="#1E293B" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <circle cx="430" cy="552" r="11" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8"/>
+  <circle cx="430" cy="552" r="6.5" fill="#1E293B"/>
+  <text x="400" y="594" text-anchor="middle" font-size="11" fill="#52606D">Swimlanes separate responsibilities; the empty diamond merges repeated checks.</text>
+</svg>

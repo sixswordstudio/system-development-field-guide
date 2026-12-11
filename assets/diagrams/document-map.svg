@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" width="800" height="490" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="800" height="490" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#334155"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#334155" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#334155" stroke="#334155" stroke-width="1"/>
+    </marker>
+    <marker id="agg-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#FFFFFF" stroke="#334155" stroke-width="1.4"/>
+    </marker>
+  </defs>
+  <text x="400" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1E293B">How the Pieces Fit Together</text>
+  <text x="400" y="50" text-anchor="middle" font-size="12" fill="#52606D">Worked Example: Happy Path Test Centre Automator (≤ 6 Use Cases, ≤ 6 Classes)</text>
+  <rect x="26" y="70" width="172" height="78" rx="7" fill="#EDF3F5" stroke="#2B4C59" stroke-width="1.6"/>
+  <rect x="26" y="70" width="172" height="24" rx="5" fill="#2B4C59"/>
+  <text x="112.0" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">1.3 System Request</text>
+  <text x="112.0" y="113.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1C323B">Business Need &amp; Value</text>
+  <text x="112.0" y="128.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#1C323B">Functional &amp; NF Reqs</text>
+  <rect x="224" y="70" width="172" height="78" rx="7" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.6"/>
+  <rect x="224" y="70" width="172" height="24" rx="5" fill="#9B6B3B"/>
+  <text x="310.0" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">3.1 Use Case Diagram</text>
+  <text x="310.0" y="113.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">5 Use Cases (&lt;= 6)</text>
+  <text x="310.0" y="128.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Student, Prof, Staff</text>
+  <rect x="422" y="70" width="172" height="78" rx="7" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.6"/>
+  <rect x="422" y="70" width="172" height="24" rx="5" fill="#9B6B3B"/>
+  <text x="508.0" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">3.2 Narrative</text>
+  <text x="508.0" y="113.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Basic, Alt &amp; Exception</text>
+  <text x="508.0" y="128.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">Triggers &amp; Outcomes</text>
+  <rect x="620" y="70" width="154" height="78" rx="7" fill="#F9F3EC" stroke="#9B6B3B" stroke-width="1.6"/>
+  <rect x="620" y="70" width="154" height="24" rx="5" fill="#9B6B3B"/>
+  <text x="697.0" y="86" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">3.3 Activity Diagram</text>
+  <text x="697.0" y="113.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">3 Swimlanes</text>
+  <text x="697.0" y="128.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#634222">[roomFree] checks</text>
+  <rect x="620" y="212" width="154" height="78" rx="7" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.6"/>
+  <rect x="620" y="212" width="154" height="24" rx="5" fill="#4B587C"/>
+  <text x="697.0" y="228" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">4.1 Class Diagram</text>
+  <text x="697.0" y="255.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">6 Classes (&lt;= 6)</text>
+  <text x="697.0" y="270.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">From CRC Cards</text>
+  <rect x="422" y="212" width="172" height="78" rx="7" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.6"/>
+  <rect x="422" y="212" width="172" height="24" rx="5" fill="#4B587C"/>
+  <text x="508.0" y="228" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">4.2 State Machine</text>
+  <text x="508.0" y="255.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">Auto-Scheduled -&gt;</text>
+  <text x="508.0" y="270.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">Confirmed / Cancelled</text>
+  <rect x="224" y="212" width="172" height="78" rx="7" fill="#EFF2F8" stroke="#4B587C" stroke-width="1.6"/>
+  <rect x="224" y="212" width="172" height="24" rx="5" fill="#4B587C"/>
+  <text x="310.0" y="228" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">4.3 Sequence Diagram</text>
+  <text x="310.0" y="255.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">Object messages</text>
+  <text x="310.0" y="270.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2F3954">1:1 with Class ops</text>
+  <rect x="26" y="212" width="172" height="78" rx="7" fill="#EDF5F0" stroke="#3F6F52" stroke-width="1.6"/>
+  <rect x="26" y="212" width="172" height="24" rx="5" fill="#3F6F52"/>
+  <text x="112.0" y="228" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FFFFFF">5.1 Verify &amp; Impact</text>
+  <text x="112.0" y="255.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">All models agree</text>
+  <text x="112.0" y="270.5" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#264733">KPIs &amp; outcomes</text>
+  <line x1="198" y1="109" x2="222" y2="109" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="396" y1="109" x2="420" y2="109" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="594" y1="109" x2="618" y2="109" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="697" y1="148" x2="697" y2="210" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="620" y1="251" x2="596" y2="251" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="422" y1="251" x2="398" y2="251" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="224" y1="251" x2="200" y2="251" stroke="#334155" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="112" y1="212" x2="112" y2="150" stroke="#3F6F52" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+  <text x="26" y="322" font-size="12" font-weight="700" fill="#52606D">ALIGNMENT CHECKS ACROSS STAGES</text>
+  <rect x="26" y="334" width="748" height="21" rx="3" fill="#F8FAFB"/>
+  <text x="38" y="349" font-size="11" font-weight="700" fill="#2B4C59">1.3 -&gt; 3.1</text>
+  <text x="128" y="349" font-size="11" fill="#1E293B">Every business requirement maps to a named use case (UC-01 to UC-05).</text>
+  <rect x="26" y="358" width="748" height="21" rx="3" fill="#FFFFFF"/>
+  <text x="38" y="373" font-size="11" font-weight="700" fill="#2B4C59">3.1 -&gt; 3.3</text>
+  <text x="128" y="373" font-size="11" fill="#1E293B">Every Activity swimlane belongs to a declared actor or the system.</text>
+  <rect x="26" y="382" width="748" height="21" rx="3" fill="#F8FAFB"/>
+  <text x="38" y="397" font-size="11" font-weight="700" fill="#2B4C59">3.2 -&gt; 3.3</text>
+  <text x="128" y="397" font-size="11" fill="#1E293B">Every Narrative alternative or exception path appears as a guarded branch.</text>
+  <rect x="26" y="406" width="748" height="21" rx="3" fill="#FFFFFF"/>
+  <text x="38" y="421" font-size="11" font-weight="700" fill="#2B4C59">4.3 -&gt; 4.1</text>
+  <text x="128" y="421" font-size="11" fill="#1E293B">Every Sequence message calls an operation defined on the receiving class.</text>
+  <rect x="26" y="430" width="748" height="21" rx="3" fill="#F8FAFB"/>
+  <text x="38" y="445" font-size="11" font-weight="700" fill="#2B4C59">4.2 -&gt; 4.1</text>
+  <text x="128" y="445" font-size="11" fill="#1E293B">Every TestBooking state matches the BookingStatus list in the Class Diagram.</text>
+  <rect x="26" y="454" width="748" height="21" rx="3" fill="#FFFFFF"/>
+  <text x="38" y="469" font-size="11" font-weight="700" fill="#2B4C59">4.x -&gt; 5.1</text>
+  <text x="128" y="469" font-size="11" fill="#1E293B">Every design choice supports an observable outcome in the Business Case.</text>
+</svg>

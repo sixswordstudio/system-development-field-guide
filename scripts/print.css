@@ -1,33 +1,33 @@
 @page {
   size: letter portrait;
-  margin: 0.62in 0.6in 0.65in 0.6in;
+  margin: 0.68in 0.72in 0.72in 0.72in;
   @top-left {
     content: "PROJECT FIELD GUIDE · SYSTEMS ANALYSIS & DESIGN";
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     font-size: 7.5pt;
-    font-weight: 700;
+    font-weight: 600;
     letter-spacing: 0.08em;
-    color: #475569;
-    border-bottom: 0.75pt solid #CBD5E1;
+    color: #52606D;
+    border-bottom: 0.6pt solid #D8E2E5;
     padding-bottom: 4pt;
-    margin-bottom: 8pt;
+    margin-bottom: 10pt;
   }
   @top-right {
-    content: "BK-2026-0418 REFERENCE EDITION";
+    content: "HAPPY PATH REFERENCE CASE";
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
     font-size: 7.5pt;
-    font-weight: 600;
+    font-weight: 500;
     letter-spacing: 0.06em;
     color: #64748B;
-    border-bottom: 0.75pt solid #CBD5E1;
+    border-bottom: 0.6pt solid #D8E2E5;
     padding-bottom: 4pt;
-    margin-bottom: 8pt;
+    margin-bottom: 10pt;
   }
   @bottom-left {
-    content: "Logical Systems Analysis · Behavioural Modelling · Interaction Design";
+    content: string(current-deliv);
     font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-    font-size: 7.5pt;
-    color: #64748B;
+    font-size: 8pt;
+    color: #52606D;
   }
   @bottom-right {
     content: "Page " counter(page) " of " counter(pages);
@@ -47,20 +47,20 @@
 }
 
 :root {
-  --ink: #0F172A;
-  --muted: #475569;
-  --border: #CBD5E1;
-  --panel: #F8FAFC;
-  --stage-color: #1E5B70;
-  --stage-bg: #E6F1F5;
-  --stage-dark: #0F3847;
+  --ink: #1E293B;
+  --muted: #52606D;
+  --border: #D8E2E5;
+  --panel: #F8FAFB;
+  --stage-color: #2B4C59;
+  --stage-bg: #EDF3F5;
+  --stage-dark: #1C323B;
 }
 
-.stage-1 { --stage-color: #1E5B70; --stage-bg: #E6F1F5; --stage-dark: #0F3847; }
-.stage-2 { --stage-color: #0F766E; --stage-bg: #E6F4F1; --stage-dark: #094843; }
-.stage-3 { --stage-color: #B45309; --stage-bg: #FEF3C7; --stage-dark: #78350F; }
-.stage-4 { --stage-color: #4338CA; --stage-bg: #EEF2FF; --stage-dark: #2E248C; }
-.stage-5 { --stage-color: #15803D; --stage-bg: #DCFCE7; --stage-dark: #0F5328; }
+.stage-1 { --stage-color: #2B4C59; --stage-bg: #EDF3F5; --stage-dark: #1C323B; }
+.stage-2 { --stage-color: #3D6B66; --stage-bg: #EDF4F3; --stage-dark: #264743; }
+.stage-3 { --stage-color: #9B6B3B; --stage-bg: #F9F3EC; --stage-dark: #634222; }
+.stage-4 { --stage-color: #4B587C; --stage-bg: #EFF2F8; --stage-dark: #2F3954; }
+.stage-5 { --stage-color: #3F6F52; --stage-bg: #EDF5F0; --stage-dark: #264733; }
 
 * {
   box-sizing: border-box;
@@ -68,8 +68,8 @@
 
 body {
   font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-  font-size: 9.5pt;
-  line-height: 1.46;
+  font-size: 9.8pt;
+  line-height: 1.52;
   color: var(--ink);
   margin: 0;
   padding: 0;
@@ -86,10 +86,22 @@ body {
 .cover-page svg {
   width: 100%;
   height: auto;
-  max-height: 10.35in;
+  max-height: 10.3in;
 }
 
 .stage-section {
+  page-break-before: always;
+}
+
+.deliverable-block {
+  break-before: page;
+}
+
+.deliverable-block.first-in-stage {
+  break-before: auto;
+}
+
+.ref-section {
   page-break-before: always;
 }
 
@@ -101,36 +113,37 @@ h2 {
   font-size: 16pt;
   font-weight: 800;
   color: var(--stage-dark);
-  border-bottom: 2pt solid var(--stage-color);
+  border-bottom: 1.5pt solid var(--stage-color);
   padding-bottom: 4pt;
   margin: 0 0 10pt 0;
   break-after: avoid;
 }
 
 h3 {
+  string-set: current-deliv content();
   font-size: 12.5pt;
   font-weight: 700;
   color: var(--stage-dark);
   background: var(--stage-bg);
-  border-left: 4pt solid var(--stage-color);
-  padding: 5pt 9pt;
+  border-left: 3.5pt solid var(--stage-color);
+  padding: 5pt 10pt;
   border-radius: 0 4pt 4pt 0;
-  margin: 14pt 0 8pt 0;
+  margin: 10pt 0 8pt 0;
   break-after: avoid;
 }
 
 h4 {
-  font-size: 10pt;
+  font-size: 9.5pt;
   font-weight: 700;
   color: var(--stage-color);
   text-transform: uppercase;
-  letter-spacing: 0.04em;
-  margin: 10pt 0 5pt 0;
+  letter-spacing: 0.05em;
+  margin: 11pt 0 5pt 0;
   break-after: avoid;
 }
 
 p {
-  margin: 0 0 7pt 0;
+  margin: 0 0 8pt 0;
 }
 
 a {
@@ -146,18 +159,18 @@ code {
   border: 0.5pt solid #E2E8F0;
   padding: 0.5pt 3pt;
   border-radius: 3pt;
-  color: #0F172A;
+  color: #1E293B;
 }
 
 pre {
-  background: #F8FAFC;
-  border: 0.75pt solid #CBD5E1;
+  background: #F8FAFB;
+  border: 0.75pt solid var(--border);
   border-left: 3pt solid var(--stage-color);
   border-radius: 4pt;
-  padding: 8pt 10pt;
+  padding: 9pt 11pt;
   font-family: Consolas, "Courier New", monospace;
   font-size: 8pt;
-  line-height: 1.4;
+  line-height: 1.45;
   white-space: pre-wrap;
   word-break: break-word;
   break-inside: avoid;
@@ -171,29 +184,33 @@ pre code {
   font-size: 8pt;
 }
 
-blockquote.cockpit {
+blockquote.summary-card {
   margin: 6pt 0 10pt 0;
-  padding: 8pt 11pt;
-  background: #F8FAFC;
-  border: 0.75pt solid #CBD5E1;
-  border-left: 3.5pt solid var(--stage-color);
+  padding: 9pt 12pt;
+  background: #F8FAFB;
+  border: 0.75pt solid var(--border);
+  border-left: 3pt solid var(--stage-color);
   border-radius: 4pt;
   font-size: 8.8pt;
   break-inside: avoid;
 }
 
-blockquote.cockpit p {
+blockquote.summary-card p {
   margin: 0 0 4pt 0;
 }
 
-blockquote.cockpit ul {
+blockquote.summary-card code {
+  white-space: nowrap;
+}
+
+blockquote.summary-card ul {
   margin: 4pt 0 0 0;
-  padding-left: 4pt;
+  padding-left: 2pt;
   list-style: none;
 }
 
-blockquote.cockpit li {
-  margin: 2pt 0;
+blockquote.summary-card li {
+  margin: 2.5pt 0;
 }
 
 .chk {
@@ -202,25 +219,25 @@ blockquote.cockpit li {
   height: 9pt;
   border: 1pt solid var(--stage-color);
   border-radius: 2pt;
-  margin-right: 5pt;
+  margin-right: 6pt;
   vertical-align: -1pt;
   background: #FFFFFF;
 }
 
 ol, ul {
-  margin: 0 0 8pt 0;
+  margin: 0 0 9pt 0;
   padding-left: 18pt;
 }
 
 li {
-  margin: 0 0 4pt 0;
+  margin: 0 0 4.5pt 0;
 }
 
 table {
   width: 100%;
   border-collapse: collapse;
-  margin: 6pt 0 10pt 0;
-  font-size: 8.5pt;
+  margin: 6pt 0 11pt 0;
+  font-size: 8.6pt;
   break-inside: avoid;
 }
 
@@ -229,13 +246,13 @@ th {
   color: var(--stage-dark);
   font-weight: 700;
   text-align: left;
-  padding: 5pt 7pt;
-  border: 0.75pt solid #CBD5E1;
+  padding: 6pt 8pt;
+  border: 0.75pt solid var(--border);
 }
 
 td {
-  padding: 5pt 7pt;
-  border: 0.75pt solid #CBD5E1;
+  padding: 6pt 8pt;
+  border: 0.75pt solid var(--border);
   vertical-align: top;
 }
 
@@ -287,7 +304,7 @@ hr {
 }
 
 .ref-list li {
-  font-size: 8.5pt;
-  margin-bottom: 5pt;
+  font-size: 8.6pt;
+  margin-bottom: 6pt;
   word-break: break-word;
 }
