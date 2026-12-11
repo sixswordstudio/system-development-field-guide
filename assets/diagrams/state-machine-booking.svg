@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 350" width="780" height="350" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="780" height="350" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="390" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Object State Machine · Booking Lifecycle (BookingStatus)</text>
+  <circle cx="44" cy="126" r="10" fill="#0F172A"/>
+  <line x1="54" y1="126" x2="92" y2="126" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="94" y="102" width="110" height="48" rx="12" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+    <text x="149" y="126.0" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2E248C">DRAFT</text>
+
+  <line x1="204" y1="126" x2="262" y2="126" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="233" y="116" text-anchor="middle" font-size="10.5" fill="#475569">submit()</text>
+
+  <rect x="264" y="102" width="150" height="48" rx="12" fill="#EEF2FF" stroke="#4338CA" stroke-width="2"/>
+    <text x="339" y="126.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#2E248C">PENDING_REVIEW</text>
+
+  <line x1="414" y1="126" x2="496" y2="126" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="455" y="116" text-anchor="middle" font-size="10.5" fill="#475569">approve()</text>
+
+  <rect x="498" y="102" width="144" height="48" rx="12" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+    <text x="570" y="126.0" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F5328">CONFIRMED</text>
+
+  <!-- Self loop on CONFIRMED -->
+  <path d="M 550 102 C 550 64, 594 64, 594 100" fill="none" stroke="#15803D" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="572" y="56" text-anchor="middle" font-size="10.5" fill="#0F5328">reviseDate(slot) [slotAvailable]</text>
+
+  <!-- CONFIRMED <-> REVISION_REQUIRED -->
+  <path d="M 530 150 L 530 226" fill="none" stroke="#B45309" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="430" y="192" text-anchor="middle" font-size="10.5" fill="#78350F">reviseDate(slot) [!slotAvailable]</text>
+
+  <rect x="470" y="228" width="198" height="48" rx="12" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text x="569" y="252.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#78350F">REVISION_REQUIRED</text>
+
+  <path d="M 608 228 L 608 152" fill="none" stroke="#15803D" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="692" y="192" text-anchor="middle" font-size="10.5" fill="#0F5328">confirm() [altRoomAssigned]</text>
+
+  <!-- CANCELLED + Final -->
+  <path d="M 339 150 L 339 252 L 266 252" fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <path d="M 470 252 L 266 252" fill="none" stroke="#64748B" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="368" y="244" text-anchor="middle" font-size="10.5" fill="#475569">cancel()</text>
+
+  <rect x="134" y="228" width="130" height="48" rx="12" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+    <text x="199" y="252.0" text-anchor="middle" font-size="12" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">CANCELLED</text>
+  <line x1="134" y1="252" x2="94" y2="252" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <circle cx="80" cy="252" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="80" cy="252" r="6.5" fill="#0F172A"/>
+
+  <text x="390" y="324" text-anchor="middle" font-size="11" fill="#475569">Trace: BK-2026-0418 · State names match BookingStatus enum (4.1) and transitions match Sequence calls (4.3).</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 290" width="760" height="290" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="760" height="290" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="380" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Current-State Operational Bottleneck (BIO-204 Date Change)</text>
+  <rect x="240" y="48" width="280" height="46" rx="8" fill="#E6F1F5" stroke="#1E5B70" stroke-width="2"/>
+    <text x="380" y="63.0" text-anchor="middle" font-size="12" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F3847">Instructor moves BIO-204 exam date</text>
+  <text x="380" y="79.0" text-anchor="middle" font-size="12" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F3847">(2026-10-18 -&gt; 2026-10-21)</text>
+  <line x1="320" y1="94" x2="180" y2="136" stroke="#1E293B" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="440" y1="94" x2="580" y2="136" stroke="#1E293B" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="40" y="138" width="280" height="48" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+    <text x="180" y="154.0" text-anchor="middle" font-size="12" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Email sent to Student (Maya Lin)</text>
+  <text x="180" y="170.0" text-anchor="middle" font-size="12" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Original booking BK-2026-0418 unchanged</text>
+  <rect x="440" y="138" width="280" height="48" rx="8" fill="#F8FAFC" stroke="#64748B" stroke-width="1.6"/>
+    <text x="580" y="154.0" text-anchor="middle" font-size="12" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Separate notice to Test Centre Coordinator</text>
+  <text x="580" y="170.0" text-anchor="middle" font-size="12" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Quiet-room capacity unverified</text>
+  <line x1="180" y1="186" x2="320" y2="220" stroke="#B45309" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="186" x2="440" y2="220" stroke="#B45309" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="165" y="222" width="430" height="48" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+    <text x="380" y="238.0" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#78350F">Conflicting records &amp; manual follow-up</text>
+  <text x="380" y="254.0" text-anchor="middle" font-size="12.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#78350F">Result: 3-5 day delay &amp; risk of missed accommodation</text>
+</svg>

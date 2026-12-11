@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" width="760" height="270" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="760" height="270" fill="#FFFFFF" rx="8"/>
+  <rect x="14" y="14" width="428" height="242" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="2"/>
+  <rect x="14" y="14" width="428" height="34" rx="8" fill="#0F766E"/>
+  <text x="30" y="36" font-size="13.5" font-weight="700" fill="#FFFFFF">2.1 · Feasibility &amp; Risk Assessment</text>
+  <rect x="30" y="58" width="396" height="27" rx="5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="44" y="76" font-size="12.5" font-weight="600" fill="#094843">1. Process Knowledge &amp; Technology Check</text>
+  <rect x="30" y="92" width="396" height="27" rx="5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="44" y="110" font-size="12.5" font-weight="600" fill="#094843">2. Compatibility, Access &amp; Privacy/Legal</text>
+  <rect x="30" y="126" width="396" height="27" rx="5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="44" y="144" font-size="12.5" font-weight="600" fill="#094843">3. Organizational Readiness &amp; Support</text>
+  <rect x="30" y="160" width="396" height="27" rx="5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="44" y="178" font-size="12.5" font-weight="600" fill="#094843">4. Economic Feasibility Mini-Ledger</text>
+  <rect x="30" y="194" width="396" height="27" rx="5" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="44" y="212" font-size="12.5" font-weight="600" fill="#094843">5. Risk Register &amp; Go/No-Go Recommendation</text>
+  <rect x="452" y="14" width="294" height="242" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="468" y="38" font-size="12.5" font-weight="700" fill="#475569">COMPANION WORKING RECORDS</text>
+  <rect x="466" y="58" width="264" height="30" rx="5" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="480" y="77" font-size="12" font-weight="500" fill="#0F172A">Proof-of-Concept &amp; Access Tickets</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 295" width="780" height="295" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="780" height="295" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="390" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Milestone Schedule Excerpt (January · Workdays Only)</text>
+  <line x1="228" y1="52" x2="228" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="261.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Mon 04</text>
+  <line x1="294" y1="52" x2="294" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="327.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Tue 05</text>
+  <line x1="360" y1="52" x2="360" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="393.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Wed 06</text>
+  <line x1="426" y1="52" x2="426" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="459.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Thu 07</text>
+  <line x1="492" y1="52" x2="492" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="525.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Fri 08</text>
+  <rect x="558" y="52" width="66" height="186" fill="#F1F5F9"/>
+  <text x="591.0" y="46" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748B">SAT/SUN</text>
+  <line x1="624" y1="52" x2="624" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="657.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Mon 11</text>
+  <line x1="690" y1="52" x2="690" y2="238" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="723.0" y="46" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Tue 12</text>
+  <text x="20" y="83" font-size="11.5" font-weight="600" fill="#0F172A">3.2 UC-02 Narrative (Analyst A)</text>
+  <rect x="232" y="68" width="124" height="22" rx="5" fill="#B45309"/>
+  <text x="20" y="117" font-size="11.5" font-weight="600" fill="#0F172A">3.3 UC-02 Activity (Analyst A)</text>
+  <rect x="364" y="102" width="58" height="22" rx="5" fill="#B45309"/>
+  <text x="20" y="151" font-size="11.5" font-weight="600" fill="#0F172A">4.1–4.2 Class &amp; State (Analyst B)</text>
+  <rect x="364" y="136" width="124" height="22" rx="5" fill="#4338CA"/>
+  <text x="20" y="185" font-size="11.5" font-weight="600" fill="#0F172A">4.3 UC-02 Sequence (Analyst B)</text>
+  <rect x="496" y="170" width="58" height="22" rx="5" fill="#4338CA"/>
+  <text x="20" y="219" font-size="11.5" font-weight="600" fill="#0F172A">5.1 Cross-Model Gate (Lead)</text>
+  <rect x="628" y="204" width="91.0" height="22" rx="5" fill="#15803D"/>
+  <polygon points="731.0,206 740.0,215 731.0,224 722.0,215" fill="#15803D"/>
+  <path d="M 356 79 L 364 79 L 364 113 L 366 113" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 356 79 L 364 79 L 364 147 L 366 147" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 488 147 L 496 147 L 496 181 L 498 181" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <path d="M 554 181 L 620 181 L 620 215 L 626 215" fill="none" stroke="#334155" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="390" y="268" text-anchor="middle" font-size="11.5" fill="#475569">Arrows show finish-to-start dependencies; diamond marks Stage 5 verification gate; weekend gap shown explicitly.</text>
+</svg>

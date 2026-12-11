@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 635" width="940" height="635" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="940" height="635" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="470" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Domain Class Diagram (BCE) · Accommodated Exam Booking System</text>
+  <rect x="20" y="52" width="262" height="118" rx="4" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.8"/>
+  <rect x="20" y="52" width="262" height="44" rx="3" fill="#E6F4F1" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="151.0" y="68" text-anchor="middle" font-size="10.5" fill="#0F766E">«boundary»</text>
+  <text x="151.0" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">BookingPortal</text>
+  <line x1="20" y1="96" x2="282" y2="96" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="28" y="112" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- activeUserId : String</text>
+  <line x1="20" y1="124" x2="282" y2="124" stroke="#0F766E" stroke-width="1.2"/>
+  <text x="28" y="140" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ promptRevision(id : String) : void</text>
+  <text x="28" y="158" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ showStatus(s : BookingStatus) : void</text>
+  <rect x="316" y="52" width="378" height="118" rx="4" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.8"/>
+  <rect x="316" y="52" width="378" height="44" rx="3" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.5"/>
+  <text x="505.0" y="68" text-anchor="middle" font-size="10.5" fill="#4338CA">«control»</text>
+  <text x="505.0" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">BookingController</text>
+  <line x1="316" y1="96" x2="694" y2="96" stroke="#4338CA" stroke-width="1.2"/>
+  <text x="324" y="112" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- activeCalendarSync : Boolean</text>
+  <line x1="316" y1="124" x2="694" y2="124" stroke="#4338CA" stroke-width="1.2"/>
+  <text x="324" y="140" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ findById(id : String) : Booking</text>
+  <text x="324" y="158" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ reviseBooking(id : String, dt : DateTime) : BookingStatus</text>
+  <rect x="734" y="52" width="186" height="168" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+  <rect x="734" y="52" width="186" height="44" rx="3" fill="#FEF3C7" stroke="#B45309" stroke-width="1.5"/>
+  <text x="827.0" y="68" text-anchor="middle" font-size="10.5" fill="#B45309">«enumeration»</text>
+  <text x="827.0" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">BookingStatus</text>
+  <line x1="734" y1="96" x2="920" y2="96" stroke="#B45309" stroke-width="1.2"/>
+  <text x="742" y="112" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">DRAFT</text>
+  <text x="742" y="130" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">PENDING_REVIEW</text>
+  <text x="742" y="148" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">CONFIRMED</text>
+  <text x="742" y="166" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">REVISION_REQUIRED</text>
+  <text x="742" y="184" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">CANCELLED</text>
+  <line x1="734" y1="196" x2="920" y2="196" stroke="#B45309" stroke-width="1.2"/>
+  <rect x="20" y="260" width="224" height="118" rx="4" fill="#FFFFFF" stroke="#1E5B70" stroke-width="1.8"/>
+  <rect x="20" y="260" width="224" height="44" rx="3" fill="#E6F1F5" stroke="#1E5B70" stroke-width="1.5"/>
+  <text x="132.0" y="276" text-anchor="middle" font-size="10.5" fill="#1E5B70">«entity»</text>
+  <text x="132.0" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Student</text>
+  <line x1="20" y1="304" x2="244" y2="304" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="28" y="320" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- studentId : String</text>
+  <text x="28" y="338" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- fullName : String</text>
+  <line x1="20" y1="350" x2="244" y2="350" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="28" y="366" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ getBookings() : Booking[*]</text>
+  <rect x="300" y="240" width="344" height="190" rx="4" fill="#FFFFFF" stroke="#1E5B70" stroke-width="1.8"/>
+  <rect x="300" y="240" width="344" height="44" rx="3" fill="#E6F1F5" stroke="#1E5B70" stroke-width="1.5"/>
+  <text x="472.0" y="256" text-anchor="middle" font-size="10.5" fill="#1E5B70">«entity»</text>
+  <text x="472.0" y="274" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Booking</text>
+  <line x1="300" y1="284" x2="644" y2="284" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="308" y="300" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- bookingId : String</text>
+  <text x="308" y="318" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- examDate : DateTime</text>
+  <text x="308" y="336" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- status : BookingStatus</text>
+  <line x1="300" y1="348" x2="644" y2="348" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="308" y="364" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ submit() : void   + approve() : void</text>
+  <text x="308" y="382" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ reviseDate(slot : RoomSlot) : BookingStatus</text>
+  <text x="308" y="400" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ markRevisionRequired() : BookingStatus</text>
+  <text x="308" y="418" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ confirm() : void  + cancel() : void</text>
+  <rect x="20" y="444" width="246" height="136" rx="4" fill="#FFFFFF" stroke="#1E5B70" stroke-width="1.8"/>
+  <rect x="20" y="444" width="246" height="44" rx="3" fill="#E6F1F5" stroke="#1E5B70" stroke-width="1.5"/>
+  <text x="143.0" y="460" text-anchor="middle" font-size="10.5" fill="#1E5B70">«entity»</text>
+  <text x="143.0" y="478" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">AccommodationProfile</text>
+  <line x1="20" y1="488" x2="266" y2="488" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="28" y="504" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- profileId : String</text>
+  <text x="28" y="522" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- extraTimePct : Integer</text>
+  <text x="28" y="540" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- quietRoom : Boolean</text>
+  <line x1="20" y1="552" x2="266" y2="552" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="28" y="568" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ isEligible() : Boolean</text>
+  <rect x="688" y="282" width="232" height="136" rx="4" fill="#FFFFFF" stroke="#1E5B70" stroke-width="1.8"/>
+  <rect x="688" y="282" width="232" height="44" rx="3" fill="#E6F1F5" stroke="#1E5B70" stroke-width="1.5"/>
+  <text x="804.0" y="298" text-anchor="middle" font-size="10.5" fill="#1E5B70">«entity»</text>
+  <text x="804.0" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RoomSlot</text>
+  <line x1="688" y1="326" x2="920" y2="326" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="696" y="342" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- slotId : String</text>
+  <text x="696" y="360" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- startsAt : DateTime</text>
+  <text x="696" y="378" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">- quietRoomFree : Boolean</text>
+  <line x1="688" y1="390" x2="920" y2="390" stroke="#1E5B70" stroke-width="1.2"/>
+  <text x="696" y="406" font-size="11" font-family="Consolas, 'Courier New', monospace" fill="#0F172A">+ reserve(id : String) : Boolean</text>
+  <!-- Portal -> Controller -->
+  <line x1="282" y1="100" x2="314" y2="100" stroke="#0F172A" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <text x="298" y="92" text-anchor="middle" font-size="10.5" fill="#475569">calls</text>
+  <!-- Controller -> Booking (navigable lookup) -->
+  <line x1="472" y1="164" x2="472" y2="238" stroke="#0F172A" stroke-width="1.6" marker-end="url(#open-arrow)"/>
+  <text x="482" y="206" font-size="10.5" fill="#475569">manages ▶ 0..*</text>
+  <!-- Controller -> RoomSlot -->
+  <path d="M 694 126 L 712 126 L 712 248 L 804 248 L 804 280" fill="none" stroke="#0F172A" stroke-width="1.5" marker-end="url(#open-arrow)"/>
+  <!-- Student -> Booking -->
+  <line x1="244" y1="316" x2="298" y2="316" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="252" y="308" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="278" y="308" font-size="10.5" font-weight="700" fill="#0F172A">0..*</text>
+  <text x="271" y="334" text-anchor="middle" font-size="10.5" fill="#475569">holds ▶</text>
+  <!-- Student *-> AccommodationProfile (composition from Student bottom y=374 to Profile top y=444) -->
+  <line x1="132" y1="376" x2="132" y2="442" stroke="#0F172A" stroke-width="1.6" marker-start="url(#comp-diamond)"/>
+  <text x="142" y="396" font-size="10.5" font-weight="700" fill="#0F172A">1</text>
+  <text x="142" y="434" font-size="10.5" font-weight="700" fill="#0F172A">0..1</text>
+  <!-- Booking -> RoomSlot -->
+  <line x1="644" y1="340" x2="686" y2="340" stroke="#0F172A" stroke-width="1.6"/>
+  <text x="650" y="332" font-size="10.5" font-weight="700" fill="#0F172A">0..*</text>
+  <text x="668" y="356" font-size="10.5" font-weight="700" fill="#0F172A">0..1</text>
+  <!-- Booking ..> BookingStatus -->
+  <path d="M 644 276 L 664 276 L 664 214 L 732 214" fill="none" stroke="#64748B" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+  <rect x="300" y="492" width="620" height="72" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="316" y="514" font-size="11.5" font-weight="700" fill="#0F172A">UML 2.5.1 Notation Key:</text>
+  <text x="316" y="534" font-size="11" fill="#475569">- private attribute · + public operation · name : Type · ▶ reading direction</text>
+  <text x="316" y="552" font-size="11" fill="#475569">── association · ──&gt; navigable · ◆── composition (lifetime) · ╌╌&gt; dependency · ──▷ generalization</text>
+  <text x="470" y="612" text-anchor="middle" font-size="11" fill="#475569">Trace: BK-2026-0418 · UC-02 · BookingController.reviseBooking() delegates state change to Booking.reviseDate().</text>
+</svg>

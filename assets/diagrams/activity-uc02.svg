@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" width="800" height="620" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <rect width="800" height="620" fill="#FFFFFF" rx="8"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#1E293B"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#64748B"/>
+    </marker>
+    <marker id="open-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="#1E293B" stroke-width="1.6"/>
+    </marker>
+    <marker id="hollow-tri" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    </marker>
+    <marker id="comp-diamond" viewBox="0 0 16 10" refX="1" refY="5" markerWidth="12" markerHeight="8" orient="auto">
+      <path d="M 1 5 L 8 1 L 15 5 L 8 9 z" fill="#1E293B" stroke="#1E293B" stroke-width="1"/>
+    </marker>
+  </defs>
+  <text x="400" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Activity Diagram · UC-02 Revise a booking on date change</text>
+  <rect x="20" y="42" width="250" height="534" fill="#FFFBEB" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="270" y="42" width="260" height="534" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="530" y="42" width="250" height="534" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="145" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#78350F">Instructor &amp; Student</text>
+  <text x="400" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#1E5B70">Booking System</text>
+  <text x="655" y="64" text-anchor="middle" font-size="13" font-weight="700" fill="#4338CA">Coordinator</text>
+  <line x1="20" y1="74" x2="780" y2="74" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Start -->
+  <circle cx="145" cy="96" r="10" fill="#0F172A"/>
+  <line x1="145" y1="106" x2="145" y2="124" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="44" y="126" width="202" height="40" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8"/>
+    <text x="145" y="138.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Submit BIO-204 date change</text>
+  <text x="145" y="154.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">(Instructor)</text>
+  <line x1="246" y1="146" x2="294" y2="146" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Merge node before repeated check -->
+  <polygon points="310,132 324,146 310,160 296,146" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.8"/>
+  <line x1="324" y1="146" x2="344" y2="146" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="346" y="124" width="164" height="44" rx="14" fill="#E6F1F5" stroke="#1E5B70" stroke-width="1.8"/>
+    <text x="428" y="138.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Validate quiet-room &amp;</text>
+  <text x="428" y="154.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">extended-time slot</text>
+  <line x1="428" y1="168" x2="428" y2="192" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- DecisionNode [slotAvailable] -->
+  <polygon points="428,194 452,216 428,238 404,216" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="348" y="210" font-size="11" font-weight="700" fill="#15803D">[slotAvailable]</text>
+  <text x="488" y="210" font-size="11" font-weight="700" fill="#B45309">[else]</text>
+
+  <!-- Right branch: Escalate in Coordinator lane -->
+  <line x1="452" y1="216" x2="554" y2="216" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="556" y="194" width="198" height="44" rx="14" fill="#EEF2FF" stroke="#4338CA" stroke-width="1.8"/>
+    <text x="655" y="208.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Mark REVISION_REQUIRED</text>
+  <text x="655" y="224.0" text-anchor="middle" font-size="11.5" font-weight="600" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">&amp; review alternate room</text>
+  <line x1="655" y1="238" x2="655" y2="262" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <polygon points="655,264 677,284 655,304 633,284" fill="#FEF3C7" stroke="#B45309" stroke-width="2"/>
+  <text x="702" y="274" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B45309">[noRoom]</text>
+  <!-- Loop back to MergeNode on [altFound] -->
+  <path d="M 655 304 L 655 328 L 310 328 L 310 162" fill="none" stroke="#4338CA" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#arrow)"/>
+  <text x="580" y="344" font-size="10.5" font-weight="700" fill="#15803D">[altFound]</text>
+  <line x1="677" y1="284" x2="730" y2="284" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <!-- Flow final (X) for manual escalation -->
+  <circle cx="744" cy="284" r="11" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <line x1="737" y1="277" x2="751" y2="291" stroke="#0F172A" stroke-width="2"/>
+  <line x1="751" y1="277" x2="737" y2="291" stroke="#0F172A" stroke-width="2"/>
+  <text x="744" y="308" text-anchor="middle" font-size="10" fill="#475569">Escalate</text>
+
+  <!-- Left branch: Confirm -->
+  <line x1="404" y1="216" x2="400" y2="216" stroke="#0F172A" stroke-width="1.8"/>
+  <line x1="428" y1="238" x2="428" y2="358" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="336" y="360" width="184" height="40" rx="14" fill="#DCFCE7" stroke="#15803D" stroke-width="1.8"/>
+    <text x="428" y="372.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F5328">Update BK-2026-0418</text>
+  <text x="428" y="388.0" text-anchor="middle" font-size="11.5" font-weight="700" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F5328">status -&gt; CONFIRMED</text>
+
+  <!-- Object Flow box -->
+  <rect x="556" y="360" width="166" height="40" rx="0" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="639" y="372.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Booking [CONFIRMED]</text>
+  <text x="639" y="388.0" text-anchor="middle" font-size="11" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">(Object Flow)</text>
+  <line x1="520" y1="380" x2="554" y2="380" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#open-arrow)"/>
+
+  <!-- Fork bar -->
+  <line x1="428" y1="400" x2="428" y2="420" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="310" y="422" width="236" height="6" rx="2" fill="#0F172A"/>
+
+  <line x1="340" y1="428" x2="145" y2="454" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="505" y1="428" x2="655" y2="454" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <rect x="44" y="456" width="202" height="38" rx="14" fill="#FFFFFF" stroke="#B45309" stroke-width="1.6"/>
+    <text x="145" y="467.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Receive confirmed</text>
+  <text x="145" y="483.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">sitting notice (Student)</text>
+  <rect x="556" y="456" width="198" height="38" rx="14" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.6"/>
+    <text x="655" y="467.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">Lock room schedule</text>
+  <text x="655" y="483.0" text-anchor="middle" font-size="11.5" font-weight="normal" font-family="Segoe UI, Arial, Helvetica, sans-serif" fill="#0F172A">(Coordinator)</text>
+
+  <!-- Join bar -->
+  <line x1="145" y1="494" x2="340" y2="518" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="655" y1="494" x2="505" y2="518" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="310" y="520" width="236" height="6" rx="2" fill="#0F172A"/>
+  <line x1="428" y1="526" x2="428" y2="544" stroke="#0F172A" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Activity Final bullseye -->
+  <circle cx="428" cy="558" r="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2"/>
+  <circle cx="428" cy="558" r="7" fill="#0F172A"/>
+  <text x="400" y="602" text-anchor="middle" font-size="11" fill="#475569">Trace: BK-2026-0418 · UC-02 · Swimlanes ordered to eliminate crossings; empty diamond merges repeated check.</text>
+</svg>
